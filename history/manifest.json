@@ -1,0 +1,246 @@
+{
+  "commit": "0bd49c13dac12df6e0a6f5ab410ce6c7d96a4c0f",
+  "snapshot_created_at": "2026-12-15",
+  "files": [
+    {
+      "path": "README.md",
+      "snapshot_path": "history/0bd49c1/README.md",
+      "sha256": "6d3c65942e658bd19eecd0b8231626c942acdb70e87acddb601789376e6dfdd4",
+      "bytes": 12145
+    },
+    {
+      "path": "adb_am/README.md",
+      "snapshot_path": "history/0bd49c1/adb_am/README.md",
+      "sha256": "7a0f1bbb36b491cdb53c0bdfe554047059161dfeb834e7e135d6606b0df2806d",
+      "bytes": 17209
+    },
+    {
+      "path": "adb_am/adb-am_complaints-registry.md",
+      "snapshot_path": "history/0bd49c1/adb_am/adb-am_complaints-registry.md",
+      "sha256": "101fe0b38a3b4dd18b95a738a306acb977cc44260f39e4dd9113e6c0197cdfd3",
+      "bytes": 3532
+    },
+    {
+      "path": "adb_am/adb-am_publications.md",
+      "snapshot_path": "history/0bd49c1/adb_am/adb-am_publications.md",
+      "sha256": "5825157e804ebcec0a94ed2835e581bbe79e645df87bacb58f71ffc533cdb675",
+      "bytes": 4103
+    },
+    {
+      "path": "afdb_irm/README.md",
+      "snapshot_path": "history/0bd49c1/afdb_irm/README.md",
+      "sha256": "e14f6acdda7d55a989ffe4dfe4b08310ac2c9267b202e2e62c9b06a32d48d445",
+      "bytes": 66855
+    },
+    {
+      "path": "case-studies/cgpl/data/adb_disclosures/README.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/adb_disclosures/README.md",
+      "sha256": "dde8b1feda7a41a5b57db85f06339a1de225496c7ee59f44f31b21c6d0a0e37b",
+      "bytes": 6907
+    },
+    {
+      "path": "case-studies/cgpl/data/air/README.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/air/README.md",
+      "sha256": "35ff35a1449d6e1db9c1dabc2413968f0e811c7954b68bc4bb91d3bf2c365b22",
+      "bytes": 19271
+    },
+    {
+      "path": "case-studies/cgpl/data/air/index_indicators.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/air/index_indicators.md",
+      "sha256": "211e8a503cd990abb3b70dd9e4982ecc1b1ae5733bb43790f84b372d3596dacb",
+      "bytes": 941
+    },
+    {
+      "path": "case-studies/cgpl/data/client_disclosures/CGPL-Mundra_management-and-monitoring-plan_2018.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/client_disclosures/CGPL-Mundra_management-and-monitoring-plan_2018.md",
+      "sha256": "cc612ffcc66fcf04f75dd325e565da80d76b353837a9ca9e2e60b3d3e4ec27c6",
+      "bytes": 8361
+    },
+    {
+      "path": "case-studies/cgpl/data/client_disclosures/README.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/client_disclosures/README.md",
+      "sha256": "50c9b5f04763d2bfce999a904ffc605b4d3cda1fca1b001e8deb7608409ade78",
+      "bytes": 62026
+    },
+    {
+      "path": "case-studies/cgpl/data/ifc_disclosures/README.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/ifc_disclosures/README.md",
+      "sha256": "4c751fc0986bb7abbc501f36b1474eb7990e052fe4477fb055801624bc022c11",
+      "bytes": 17310
+    },
+    {
+      "path": "case-studies/cgpl/data/marine/public-literature.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/data/marine/public-literature.md",
+      "sha256": "96d971821150b9a1b7d4f095eebb9789e95dd2725b6289170377be6c792b774a",
+      "bytes": 763
+    },
+    {
+      "path": "case-studies/cgpl/images/README.md",
+      "snapshot_path": "history/0bd49c1/case-studies/cgpl/images/README.md",
+      "sha256": "7491915401eb9e258e8b1739631a10132bba000c8b1811445321f6b85187eb21",
+      "bytes": 14615
+    },
+    {
+      "path": "case-studies/yanacocha/case-detail/cao_eligible-complaints.md",
+      "snapshot_path": "history/0bd49c1/case-studies/yanacocha/case-detail/cao_eligible-complaints.md",
+      "sha256": "221fd2e96d43ce7d7adcba2a4df70917c85facf353655f4d5e92c41000aeb637",
+      "bytes": 3326
+    },
+    {
+      "path": "case-studies/yanacocha/case-detail/comparison-projects.md",
+      "snapshot_path": "history/0bd49c1/case-studies/yanacocha/case-detail/comparison-projects.md",
+      "sha256": "88a393e0a1c168b27238ac04c25f9ba3495e6a39cd0fce188f55376e9b911921",
+      "bytes": 565
+    },
+    {
+      "path": "case-studies/yanacocha/case-detail/financing-public.md",
+      "snapshot_path": "history/0bd49c1/case-studies/yanacocha/case-detail/financing-public.md",
+      "sha256": "6733abdff25fe0d808bf67004a3a9d9e07ee2920463910a9a811037e5338a540",
+      "bytes": 890
+    },
+    {
+      "path": "case-studies/yanacocha/context/water.md",
+      "snapshot_path": "history/0bd49c1/case-studies/yanacocha/context/water.md",
+      "sha256": "b4b180081054991b82c7c9fad626c498880c57b4379887d55ebb6590b6ef1cb2",
+      "bytes": 1122
+    },
+    {
+      "path": "comparison/IAM-comparison_fairness.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_fairness.md",
+      "sha256": "420866b3c134328755195ad833039e29a8ebffe3544236e9e6f8e2169879edcd",
+      "bytes": 2176
+    },
+    {
+      "path": "comparison/IAM-comparison_independance.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_independance.md",
+      "sha256": "3a30e515db13a7291e1fd054c5cfd07774693dab38b135d8325435e70913acf1",
+      "bytes": 4582
+    },
+    {
+      "path": "comparison/IAM-comparison_monitoring.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_monitoring.md",
+      "sha256": "1edd0923d2a916503258d4a79c52f66868093a3ccbb682117a913db0621970c1",
+      "bytes": 533
+    },
+    {
+      "path": "comparison/IAM-comparison_sequencing.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_sequencing.md",
+      "sha256": "d0786e4adf69b51c76aa9da731f783bb58de397c6f2059673e659a0edc2d2e2f",
+      "bytes": 622
+    },
+    {
+      "path": "comparison/IAM-comparison_site-visits.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_site-visits.md",
+      "sha256": "67477e9d4b71cea7f48ed08650dfe4b5227e2f9fc508dfd87013058a3e4237f8",
+      "bytes": 492
+    },
+    {
+      "path": "comparison/IAM-comparison_structure",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_structure",
+      "sha256": "155f796d37aa079f5d655bea1d6e4fc62606b27f9ee5b63ebbf67cf62b15774d",
+      "bytes": 589
+    },
+    {
+      "path": "comparison/IAM-comparison_time-limits.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_time-limits.md",
+      "sha256": "e11d1f13676333001d8d3107576602a785605085adec871d42ac353f9242ddaa",
+      "bytes": 576
+    },
+    {
+      "path": "comparison/IAM-comparison_transparency.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-comparison_transparency.md",
+      "sha256": "7367778a19e3fa79498786176fb579c2cd0eaee6ab742bfe53e0669bdd545936",
+      "bytes": 4345
+    },
+    {
+      "path": "comparison/IAM-process-handing_tabular.md",
+      "snapshot_path": "history/0bd49c1/comparison/IAM-process-handing_tabular.md",
+      "sha256": "f6b6d08e630d4e21bfac94af2c5ee83308aa9a19a3a961628b2416e3e606b56a",
+      "bytes": 6013
+    },
+    {
+      "path": "ebrd_pcm/README.md",
+      "snapshot_path": "history/0bd49c1/ebrd_pcm/README.md",
+      "sha256": "f792e216228a0afdc03044a4ece9f3ac61bcf08868a4b723b4df21c882aac2e5",
+      "bytes": 37107
+    },
+    {
+      "path": "eib_cm/README.md",
+      "snapshot_path": "history/0bd49c1/eib_cm/README.md",
+      "sha256": "44db5eb3c4c165c943fe556ac504ee6015015ae275fa59a238a6225bf2811d55",
+      "bytes": 120887
+    },
+    {
+      "path": "eib_cm/flowchart_EIB-es-gov.md",
+      "snapshot_path": "history/0bd49c1/eib_cm/flowchart_EIB-es-gov.md",
+      "sha256": "7d8106acb7b90b68ac18545fec42849fae927f79201f629474ca17ca7731531d",
+      "bytes": 845
+    },
+    {
+      "path": "eib_cm/flowchart_EIB-main.md",
+      "snapshot_path": "history/0bd49c1/eib_cm/flowchart_EIB-main.md",
+      "sha256": "8d9064a3b46589925c7c46ecd8134f1bbe9794078001421ed46c856146daec43",
+      "bytes": 2671
+    },
+    {
+      "path": "idb-iic_mici/README.md",
+      "snapshot_path": "history/0bd49c1/idb-iic_mici/README.md",
+      "sha256": "fc678649e8bcd9de7f46b75877e0405ed3f4eb0da0f0dcb1a35e5e34336ec309",
+      "bytes": 16511
+    },
+    {
+      "path": "idb-iic_mici/idb_idb.md",
+      "snapshot_path": "history/0bd49c1/idb-iic_mici/idb_idb.md",
+      "sha256": "d311775d948f200208bc4a6975c8663297a1033d6a1284581d773acbe46805e5",
+      "bytes": 80
+    },
+    {
+      "path": "idb-iic_mici/idb_iic.md",
+      "snapshot_path": "history/0bd49c1/idb-iic_mici/idb_iic.md",
+      "sha256": "1b79e4b835a51e88547d353c8ec5199732bf13692dc3386c00999a0ba6fa007a",
+      "bytes": 80
+    },
+    {
+      "path": "wbg_ibrd-ida_ip/README.md",
+      "snapshot_path": "history/0bd49c1/wbg_ibrd-ida_ip/README.md",
+      "sha256": "a41c5fd057d9f008eb128cebcb9d2f01cc420cff14cc9f031a97eccd2e69dc11",
+      "bytes": 20947
+    },
+    {
+      "path": "wbg_ibrd-ida_ip/context.md",
+      "snapshot_path": "history/0bd49c1/wbg_ibrd-ida_ip/context.md",
+      "sha256": "b213d2727d268ae249cccfc65ce791801f235cf5aa1360872fd4ea821b90b955",
+      "bytes": 6557
+    },
+    {
+      "path": "wbg_ifc-miga_cao/README.md",
+      "snapshot_path": "history/0bd49c1/wbg_ifc-miga_cao/README.md",
+      "sha256": "c055312445c0b66d08e48cd6f3b7c16fde355d150998745c4d71d3bed081c9c9",
+      "bytes": 16055
+    },
+    {
+      "path": "wbg_ifc-miga_cao/flowchart_CAO.md",
+      "snapshot_path": "history/0bd49c1/wbg_ifc-miga_cao/flowchart_CAO.md",
+      "sha256": "643d81cc896b28eee6e4c3aa3fa3086e60c5372bb9af9593250f504a3819e32c",
+      "bytes": 1323
+    },
+    {
+      "path": "wbg_ifc-miga_cao/operational-guidelines.md",
+      "snapshot_path": "history/0bd49c1/wbg_ifc-miga_cao/operational-guidelines.md",
+      "sha256": "8a1f0e21c5c26b3c089a83e2ff09bfccbb8132e458ce8ab956e96d3638b2ea3d",
+      "bytes": 3447
+    },
+    {
+      "path": "wbg_ifc-miga_cao/sandbox/README.md",
+      "snapshot_path": "history/0bd49c1/wbg_ifc-miga_cao/sandbox/README.md",
+      "sha256": "11586d2eb43b73e539caa3d158c883336c0e2c904b309c0c5ffe2c9b83d562a1",
+      "bytes": 16
+    },
+    {
+      "path": "wbg_ifc-miga_cao/site/README.md",
+      "snapshot_path": "history/0bd49c1/wbg_ifc-miga_cao/site/README.md",
+      "sha256": "a85d91e59ce3ddcabae96403bdb5e4bdec23438a659466e15de78df64bb09ebd",
+      "bytes": 175
+    }
+  ]
+}

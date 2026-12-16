@@ -1,38 +1,24 @@
-CAO Operational Guidelines 2013
- 
+# CAO policy and historical Operational Guidelines
 
-CAO initiated an update of its Operational Guidelines in 2012 in response to recommendations from an independent review of CAO’s effectiveness in 2010 and a review by the World Bank Group Board's Committee on Governance and Executive Directors' Administrative Matters (COGAM) in 2011. This was the third update to the CAO Operational Guidelines since 2000.
+> **Continuing research:** Read the [expanded web edition](https://iam.applied-anthro.com/ifc-miga-cao/overview) for this topic.
 
-The update involved a year-long review of CAO's procedures and practice. CAO facilitated a 90-day public consultation period (June 25 - August 24, 2012) and solicited written comments on the Operational Guidelines from IFC/MIGA staff, local and international civil society groups, and other stakeholders. CAO organized the comments it received topographically based on the major sections of the Operational Guidelines, and responded to the broader issues raised by multiple stakeholders. 
+Editorial revision: 15 December 2026. Historical evidence retains its own dates.
 
-Each comment is referenced in CAO's response document, which can be viewed at the links below.
+The [official policy library](https://www.cao-ombudsman.org/policies-guidelines), inspected on 15 December 2026, is the preferred source for current policy, translations and earlier guidelines.
 
-CAO appreciates the participation and contributions made by IFC/MIGA staff, civil society, and other stakeholders during the review of CAO's Operational Guidelines . 
+| Instrument | Period or role | Interpretation |
+| --- | --- | --- |
+| Operational Guidelines 2000 | Historical edition | Identify its applicability in a dated case account |
+| Operational Guidelines 2004 | Historical revision | Do not relabel a later translation as the original instrument |
+| Operational Guidelines 2007 | Historical revision | Keep file language and edition separate |
+| Operational Guidelines 2013 | Pre-2021 framework | Can remain relevant through case-specific transition |
+| IFC/MIGA CAO Policy 2021 | Successor effective July 2021 | Board reporting and revised case-handling framework |
+| Transitional arrangements | Treatment of existing cases | Check function and case stage before applying the successor |
 
-* [CAO Operational Guidelines 2013 (English)](http://www.cao-ombudsman.org/howwework/documents/CAOOperationalGuidelines2013_ENGLISH.pdf)
-* [العربية (Arabic)](http://www.cao-ombudsman.org/howwework/documents/CAOOperationalGuidelines2013_ENGLISH.pdf)
-* [普通话(Chinese)](http://www.cao-ombudsman.org/howwework/documents/CAOOperationalGuidelines2013_ENGLISH.pdf)
-* [Français (French)](http://www.cao-ombudsman.org/documents/CAO_OpGuide_FRE_Final.pdf)
-* [Português (Portuguese)](http://www.cao-ombudsman.org/documents/CAO_OpGuide_FRE_Final.pdf)
-* [Pусский (Russian)](http://www.cao-ombudsman.org/documents/CAO_OpGuide_FRE_Final.pdf)
-* [Español (Spanish)](http://www.cao-ombudsman.org/documents/CAO_OpGuide_FRE_Final.pdf)
+The library lists the current policy in Arabic, Chinese, English, French, Japanese, Portuguese, Russian and Spanish. **Those labels refer to the official library, not a newly verified set of direct downloads.** The earlier note contained language-to-file mismatches; those unverified links are removed from the reading edition and remain visible only in history.
 
- 
+The [English 2021 policy](https://www.cao-ombudsman.org/sites/default/files/CAO%20Policy%20Layout/CAO-Policy-ENG.pdf) was retrieved and its relevant process provisions reviewed. Other translations have not each been opened and identity-checked. A successful file request alone would not establish the right language or edition.
 
-Operational Guidelines 2007 version
-* [Operational Guidelines - English](http://www.cao-ombudsman.org/about/whoweare/documents/EnglishCAOGuidelines06.08.07Web.pdf)
-* [Directive opérationelles - Français](http://www.cao-ombudsman.org/about/whoweare/documents/FrenchCAOGuidelines06.08.07Web.pdf)
-* [Diretrizes operacionais - Portugues](http://www.cao-ombudsman.org/about/whoweare/documents/FrenchCAOGuidelines06.08.07Web.pdf)
-* [Directrices operacionales - Español](http://www.cao-ombudsman.org/about/whoweare/documents/FrenchCAOGuidelines06.08.07Web.pdf)
-* [Оперативное руководство - русский (Russian)](http://www.cao-ombudsman.org/about/whoweare/documents/FrenchCAOGuidelines06.08.07Web.pdf)
-* [业务准则 - 中国 (Chinese)](http://www.cao-ombudsman.org/about/whoweare/documents/ChineseCAOGuidelines06.08.07Web.pdf)
-* [(Arabic) المبادئ التوجيهية التشغيلية -- العربية](http://www.cao-ombudsman.org/about/whoweare/documents/ChineseCAOGuidelines06.08.07Web.pdf)
- 
+See the [institutional guide](README.md), [process discussion](flowchart_CAO.md) and [separate WBG integration chronology](../comparison/policy-history.md).
 
-Operational Guidelines 2004 version
-* [Operational Guidelines - English](http://www.cao-ombudsman.org/about/whoweare/documents/ChineseCAOGuidelines06.08.07Web.pdf)
-* [Español](http://www.cao-ombudsman.org/about/whoweare/documents/ChineseCAOGuidelines06.08.07Web.pdf)
-* [Français](http://www.cao-ombudsman.org/about/whoweare/documents/ChineseCAOGuidelines06.08.07Web.pdf)
-
-Operational Guidelines 2000 version
-* [Operational Guidelines - English](http://www.cao-ombudsman.org/howwework/documents/FINALCAOGUIDELINESINENGLISH.pdf)
+The [earlier research extract](../history/0bd49c1/wbg_ifc-miga_cao/operational-guidelines.md) is preserved with its original strings and source addresses. It has not been revalidated by preservation.

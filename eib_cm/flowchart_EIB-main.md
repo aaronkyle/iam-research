@@ -1,65 +1,29 @@
-### EIB Complaints Mechanism - Flowcharts of the complaints handling process
+# EIB complaint pathways: policy and case boundaries
 
-```mermaid
-graph TD
- A>Complaint received] --> B[Admissibility check]
- B --> C{Admissible?}
- C -->|No| D>Negative response to complainant]
- C -->|Yes| E[Register complaint]
- E --> F>Letter to complainant / acknowledgement]
- E --> G>Notification to Directories]
- F --> H[Assessment / Investigation]
- G --> H
- H --> I[Draft Conclusions Report]
- I --> J[Discussion of Draft Conclusions Report - internal]
- J --> K[Discussion of Draft Conclusions Report - external]
- K --> L>Final Conclusions Report]
- L --> N
- M>Services Response] --> N{Agreement reached?}
- N -->|No| O[Submission to concerned members of the Management Committee]
- N -->|Yes| O
- O --> P[Information to the Management Committee]
- O --> Q[Decision by the Management Committee]
- P --> R>Conclusions Report and Management Response sent to complainant]
- Q --> R
+> **Continuing research:** Read the [expanded EIB process guide](https://iam.applied-anthro.com/eib-cm/process).
 
-note1[Maximum of 10 working days after receipt.] --> D
-note1 --> F
+Editorial revision: 15 December 2026. Sources: [official EIB overview](https://www.eib.org/en/about/accountability/complaints/) and [adopted 2026 policy](https://www.eib.org/files/publications/20250334-290926-complaints-mechanism-policy-en.pdf).
 
-note2[The first step is an initial assessment to determine <br/> the seriousness of the concerns raised, which<br/> will include an initial meeting with the EIB services<br/> concerned and review of available information / <br/> documentation, followed by meetings with external <br/> stakeholders if deemed necessary. If such concerns seem <br/>grounded, an investigation, including compliance<br/> review, will always take place. If deemed necessary and<br/> fruitful, this investigation / compliance review may be<br/> supplemented by other light problem solving and<br/> mediation techniques, with a view to properly<br/> address the issues raised.] --> H
+![EIB governing-policy boundary: the official summary applies the previous policy before 1 October 2026 and the new policy from that receipt date.](../figures/eib-policy-boundary-2026.svg)
 
-note3[Draft report is discussed first with operational services.] --> J
+The official overview uses **receipt date**. Policy paragraph 123 also says the 2018 policy/procedures continue for cases **registered before** effectiveness. Preserve both event dates and consult CM if they straddle the boundary; do not substitute an editorial date or assume a historical case changed rules.
 
-note4[Draft report is then circulated to complainants, promoter and local<br/> authorities whenever applicable.] --> K
+## Selected 2026 environmental and social route
 
-note5[The final report is sent to relevant DGs <br/> for possible response, within 10 working days.] --> L
+| Stage / actor | Decision or condition | Policy locator |
+| --- | --- | --- |
+| CM admissibility | Assess scope and eligibility; an inadmissible decision closes the case | Paragraphs 30–41 |
+| CM screening | Select appropriate route, taking complainant preference into account | Paragraphs 42–43 |
+| Early resolution with services | Requires agreement and specified conditions; case stays open; unresolved issues can proceed to assessment | Paragraphs 44–46 |
+| Initial dispute-resolution assessment | Examine feasibility, context and voluntary participation | Paragraphs 47–49 and following provisions |
+| Dispute resolution / monitoring | Facilitate agreed response; monitor an agreement unless parties agree otherwise | Paragraph 48 and dispute-resolution section |
+| Initial compliance assessment | Determine whether compliance review criteria are met | Section II.A, compliance provisions |
+| Compliance review and response | Conclusions, services’ response and any corrective-action process | Section II.A; distinct from agreement monitoring |
 
-style note1 fill:#fff,stroke:#f66,stroke-width:2px,stroke-dasharray: 5, 5;
+Information complaints follow **Section II.B**, with their own screening, early-resolution and compliance provisions. These are not automatically E&S mediation cases. European Ombudsman recourse is addressed in the final provisions, paragraphs 121–122, under the Ombudsman’s own mandate and admissibility conditions.
 
-style note2 fill:#fff,stroke:#f66,stroke-width:2px,stroke-dasharray: 5, 5;
+## Earlier cases and diagram source
 
-style note3 fill:#fff,stroke:#f66,stroke-width:2px,stroke-dasharray: 5, 5;
+The [original main Mermaid diagram](../history/0bd49c1/eib_cm/flowchart_EIB-main.md) contains legacy deadlines and Management Committee steps. Its source edition was not established in that note; its arrows and timing are not carried forward as verified 2026 rules. The [specialist historical branch](flowchart_EIB-es-gov.md) remains separately labelled.
 
-style note4 fill:#fff,stroke:#f66,stroke-width:2px,stroke-dasharray: 5, 5;
-
-style note5 fill:#fff,stroke:#f66,stroke-width:2px,stroke-dasharray: 5, 5;
-
-style A fill:#ccc
-style B fill:#ffcc99
-style C fill:#c8e6c9
-style D fill:#e1f5fe
-style E fill:#ccc
-style F fill:#e1f5fe
-style G fill:#e1f5fe
-style H fill:#ffcc99
-style I fill:#ffcc99
-style J fill:#ccc
-style K fill:#ccc
-style L fill:#e1f5fe
-style N fill:#c8e6c9
-style M fill:#fff8e1
-style O fill:#ccc
-style P fill:#ccc
-style Q fill:#ccc
-style R fill:#e1f5fe
-```
+See the [EIB guide](README.md), [Tanahu study](../case-studies/tanahu/README.md) and [timing methods](../comparison/IAM-comparison_time-limits.md).

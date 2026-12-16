@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "revision": "2026-12-15",
+  "guides": [
+    {
+      "content_id": "adb",
+      "path": "adb_am/README.md",
+      "web_url": "https://iam.applied-anthro.com/adb-am/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "A pending review does not change the governing policy. Further case-level follow-up and community accounts remain to be assessed."
+      ]
+    },
+    {
+      "content_id": "afd",
+      "path": "afd_es_complaints/README.md",
+      "web_url": "https://iam.applied-anthro.com/afd-es-complaints/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "A 2026 upload folder does not date the rules. Public disclosure does not establish completion of every action plan."
+      ]
+    },
+    {
+      "content_id": "afdb",
+      "path": "afdb_irm/README.md",
+      "web_url": "https://iam.applied-anthro.com/afdb-irm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Current fourth-review outcomes and case-level remedy are not established here. The history page was accessible through indexed text only."
+      ]
+    },
+    {
+      "content_id": "aiib",
+      "path": "aiib_ppm/README.md",
+      "web_url": "https://iam.applied-anthro.com/aiib-ppm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Combined requests are not individual communications. Missing year groups do not establish zero intake. Management-reported resolution is not an independent finding."
+      ]
+    },
+    {
+      "content_id": "bstdb",
+      "path": "bstdb_complaints/README.md",
+      "web_url": "https://iam.applied-anthro.com/bstdb-complaints/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Required internal reports do not establish public statistical disclosure. No public landmark E&S finding identified in these reviewed sources."
+      ]
+    },
+    {
+      "content_id": "cdb",
+      "path": "cdb_pcm/README.md",
+      "web_url": "https://iam.applied-anthro.com/cdb-pcm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Exact establishment and operational dates need an authoritative instrument. Office categories are not a reconciled register; no adequately documented named case selected."
+      ]
+    },
+    {
+      "content_id": "dfc",
+      "path": "us_dfc_iam/README.md",
+      "web_url": "https://iam.applied-anthro.com/us-dfc-iam/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Paragraph 175 resolves the general governing instrument, but individual filing/eligibility dates and transitional applicability still need checking. Community-confirmed remedy remains separate."
+      ]
+    },
+    {
+      "content_id": "ebrd",
+      "path": "ebrd_pcm/README.md",
+      "web_url": "https://iam.applied-anthro.com/ebrd-ipam/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "The legacy register is not the current IPAM portfolio. Case-specific implementation and affected-person assessments need continued review."
+      ]
+    },
+    {
+      "content_id": "eib",
+      "path": "eib_cm/README.md",
+      "web_url": "https://iam.applied-anthro.com/eib-cm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Environmental and social project complaints are only part of the broader remit. The 2025 review’s substantive conclusions and individual remedy records need fuller assessment.",
+        "The integrated 2026 E&S and information schematics are selected routes. Historical cases retain earlier policy periods; no independent or community-wide remedy conclusion follows from institutional agreement monitoring."
+      ]
+    },
+    {
+      "content_id": "findev",
+      "path": "findev_iam/README.md",
+      "web_url": "https://iam.applied-anthro.com/findev-iam/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "A separate operational launch and a complete intake series are not established. The 2021 formalization and 2023 inaugural policy approval are distinct milestones."
+      ]
+    },
+    {
+      "content_id": "icm",
+      "path": "fmo_deg_proparco_icm/README.md",
+      "web_url": "https://iam.applied-anthro.com/fmo-deg-proparco-icm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Concluded dialogue does not establish completion of every commitment. Several complaints can form one case; participating banks are not separate mechanisms."
+      ]
+    },
+    {
+      "content_id": "gcf",
+      "path": "gcf_irm/README.md",
+      "web_url": "https://iam.applied-anthro.com/gcf-irm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "The archive’s 2014 TOR entry and the 2013 mandate need instrument-level reconciliation. A July-2021 filename alone does not establish a revision."
+      ]
+    },
+    {
+      "content_id": "idb",
+      "path": "idb-iic_mici/README.md",
+      "web_url": "https://iam.applied-anthro.com/idb-mici/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Legacy records and conflicting dates retain native fields. Completed-case timing is not an effectiveness rate. New monitoring and community evidence remain to be assessed."
+      ]
+    },
+    {
+      "content_id": "cao",
+      "path": "wbg_ifc-miga_cao/README.md",
+      "web_url": "https://iam.applied-anthro.com/ifc-miga-cao/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Mergers, document-date conflicts and annual-total disagreements remain visible. Closure, noncompliance and agreements do not establish remedy."
+      ]
+    },
+    {
+      "content_id": "iki",
+      "path": "iki_icm/README.md",
+      "web_url": "https://iam.applied-anthro.com/iki-icm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Confidential settlement terms and unpublished findings remain unknown. A compliance appraisal is not a final finding."
+      ]
+    },
+    {
+      "content_id": "jbic",
+      "path": "jbic_examiners/README.md",
+      "web_url": "https://iam.applied-anthro.com/jbic-examiners/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "The procedural origin is not the current bank’s incorporation. Two publication intervals cannot support an institutional speed ranking. Substantive implementation remains case-specific."
+      ]
+    },
+    {
+      "content_id": "jica",
+      "path": "jica_examiners/README.md",
+      "web_url": "https://iam.applied-anthro.com/jica-examiners/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Acceptance is not a full investigation. Recorded management commitments and Requesters’ opinions do not establish completion or agreement on remedy."
+      ]
+    },
+    {
+      "content_id": "kfw",
+      "path": "kfw_complaints/README.md",
+      "web_url": "https://iam.applied-anthro.com/kfw-complaints/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Earliest establishment date unresolved. Running identifiers do not establish total intake. Annual resolved cohorts are not annual closures or evidence of completed remedy."
+      ]
+    },
+    {
+      "content_id": "nexi",
+      "path": "nexi_objections/README.md",
+      "web_url": "https://iam.applied-anthro.com/nexi-objections/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Japanese-language activity and examiner disclosures require further review. The English entry point alone does not establish a complete public case portfolio."
+      ]
+    },
+    {
+      "content_id": "nib",
+      "path": "nib_project_accountability/README.md",
+      "web_url": "https://iam.applied-anthro.com/nib-project-accountability/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "Earliest mechanism establishment not established. Confidentiality and a preliminary assessment do not establish a public finding or zero other contacts."
+      ]
+    },
+    {
+      "content_id": "undp",
+      "path": "undp_secu_srm/README.md",
+      "web_url": "https://iam.applied-anthro.com/undp-secu-srm/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "SES effectiveness is a safeguards date, not automatically an exact mechanism founding date. Management claims, monitoring and community positions remain distinct.",
+        "The 2026 guidance edition does not establish its exact revision or adoption date; Country Office and corporate records need separate coverage."
+      ]
+    },
+    {
+      "content_id": "world-bank",
+      "path": "wbg_ibrd-ida_ip/README.md",
+      "web_url": "https://iam.applied-anthro.com/world-bank-ip-drs/overview",
+      "edition": "concise institutional guide",
+      "editorial_reviewed_at": "2026-12-15",
+      "web_registry_reviewed_at": "2026-11-22",
+      "lifetime_case_coverage_verified": false,
+      "limits": [
+        "The two IAMnet rows map to one guide, not one interchangeable function. Management reporting and Board-authorized Panel verification are different evidence."
+      ]
+    }
+  ]
+}
