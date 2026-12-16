@@ -1,0 +1,2 @@
+source_id,source_url,source_sha256,edition,observed_at,retrieval_status,material_type,source_type,note
+official:gcf:f1eb677018e85e14f3f1,https://irm.greenclimate.fund/case-register,2c5e2fde77e75c5ae36e1fe0179344f79a6e34baca499dc602362d3271d00571,,2026-11-23T11:34:22.745566+00:00,captured,official_response,official source version; not an entity identity,A source version or representation; hash does not establish a unique complaint identity.

@@ -1,58 +1,46 @@
-# IAM · Accountability in practice
+# Independent accountability mechanisms
 
-Independent accountability mechanisms provide ways for people affected by development-finance projects to raise concerns, seek agreed solutions and examine whether institutions followed their policies.
+A research archive on how international financial institutions receive project complaints, examine their own conduct and respond to people affected by their investments. The focus is the **mechanisms themselves**: their development, authority, procedures, casework and evidence of results.
 
-This repository is the **Markdown research companion** to [IAM: Accountability in practice](https://iam.applied-anthro.com/). Read concise guides, selected comparisons and evidence notes here; use the web edition for interactive casework and deeper exploration.
+Start with an IAM below. Each overview explains its institutional history, mandate, governance and complaint pathways, discusses selected cases, and summarizes the available case data. Supporting CSVs sit inside the relevant IAM folder.
 
-## Start with a question
+## IAMs
 
-- **Which mechanism covers the project?** Find the institution in the guide directory below.
-- **Who can file, and what happens next?** Read [access and pathways](comparison/IAM-comparison_fairness.md) and the [process comparison](comparison/process-handling.md).
-- **Who controls the process?** Compare [independence](comparison/independence.md) and [institutional structure](comparison/structure.md).
-- **What changed for affected people?** Follow [project studies](case-studies/README.md), [monitoring](comparison/IAM-comparison_monitoring.md) and [lessons](comparison/themes-and-lessons.md).
-- **How strong is the evidence?** Read the [methods](methods/README.md), [coverage and gaps](methods/coverage.md) and [source guide](sources/README.md).
-
-## Institutional guides
-
-Each of the web edition’s 22 institutional guides has a substantive Markdown overview. Seven retain the repository’s existing research-folder paths; fifteen extend its coverage. A guide is an editorial unit: it is not a count of IAMnet members or a claim of complete global coverage.
-
-| Institution and mechanism | Web edition |
+| Institution | Mechanism overview and data |
 | --- | --- |
-| [ADB · Accountability Mechanism](adb_am/README.md) | [Expanded guide](https://iam.applied-anthro.com/adb-am/overview) |
-| [AFD · Environmental and social complaints](afd_es_complaints/README.md) | [Expanded guide](https://iam.applied-anthro.com/afd-es-complaints/overview) |
-| [AfDB · Independent Recourse Mechanism](afdb_irm/README.md) | [Expanded guide](https://iam.applied-anthro.com/afdb-irm/overview) |
-| [AIIB · Project-affected People’s Mechanism](aiib_ppm/README.md) | [Expanded guide](https://iam.applied-anthro.com/aiib-ppm/overview) |
-| [BSTDB · Complaints Mechanism](bstdb_complaints/README.md) | [Expanded guide](https://iam.applied-anthro.com/bstdb-complaints/overview) |
-| [CDB · Projects Complaints Mechanism](cdb_pcm/README.md) | [Expanded guide](https://iam.applied-anthro.com/cdb-pcm/overview) |
-| [DFC · Independent Accountability Mechanism](us_dfc_iam/README.md) | [Expanded guide](https://iam.applied-anthro.com/us-dfc-iam/overview) |
-| [EBRD · IPAM](ebrd_pcm/README.md) | [Expanded guide](https://iam.applied-anthro.com/ebrd-ipam/overview) |
-| [EIB Group · Complaints Mechanism](eib_cm/README.md) | [Expanded guide](https://iam.applied-anthro.com/eib-cm/overview) |
-| [FinDev Canada · IAM](findev_iam/README.md) | [Expanded guide](https://iam.applied-anthro.com/findev-iam/overview) |
-| [FMO / DEG / Proparco · ICM](fmo_deg_proparco_icm/README.md) | [Expanded guide](https://iam.applied-anthro.com/fmo-deg-proparco-icm/overview) |
-| [GCF · Independent Redress Mechanism](gcf_irm/README.md) | [Expanded guide](https://iam.applied-anthro.com/gcf-irm/overview) |
-| [IDB Group · MICI](idb-iic_mici/README.md) | [Expanded guide](https://iam.applied-anthro.com/idb-mici/overview) |
-| [IFC / MIGA · CAO](wbg_ifc-miga_cao/README.md) | [Expanded guide](https://iam.applied-anthro.com/ifc-miga-cao/overview) |
-| [IKI · Independent Complaint Mechanism](iki_icm/README.md) | [Expanded guide](https://iam.applied-anthro.com/iki-icm/overview) |
-| [JBIC · Examiners](jbic_examiners/README.md) | [Expanded guide](https://iam.applied-anthro.com/jbic-examiners/overview) |
-| [JICA · Examiners](jica_examiners/README.md) | [Expanded guide](https://iam.applied-anthro.com/jica-examiners/overview) |
-| [KfW Development Bank · Complaints](kfw_complaints/README.md) | [Expanded guide](https://iam.applied-anthro.com/kfw-complaints/overview) |
-| [NEXI · Objection Procedures](nexi_objections/README.md) | [Expanded guide](https://iam.applied-anthro.com/nexi-objections/overview) |
-| [NIB · Project Accountability](nib_project_accountability/README.md) | [Expanded guide](https://iam.applied-anthro.com/nib-project-accountability/overview) |
-| [UNDP · SECU / SRM](undp_secu_srm/README.md) | [Expanded guide](https://iam.applied-anthro.com/undp-secu-srm/overview) |
-| [World Bank · Inspection Panel / DRS](wbg_ibrd-ida_ip/README.md) | [Expanded guide](https://iam.applied-anthro.com/world-bank-ip-drs/overview) |
+| ADB | [Accountability Mechanism](iams/adb_am/README.md) |
+| AFD | [Environmental and Social Complaints Mechanism](iams/afd_es_complaints/README.md) |
+| AfDB | [Independent Recourse Mechanism](iams/afdb_irm/README.md) |
+| AIIB | [Project-affected People’s Mechanism](iams/aiib_ppm/README.md) |
+| BSTDB | [Complaints Mechanism](iams/bstdb_complaints/README.md) |
+| CDB | [Projects Complaints Mechanism](iams/cdb_pcm/README.md) |
+| DFC / OPIC | [Independent Accountability Mechanism](iams/us_dfc_iam/README.md) |
+| EBRD | [Independent Project Accountability Mechanism](iams/ebrd_ipam/README.md) |
+| EIB Group | [Complaints Mechanism](iams/eib_cm/README.md) |
+| FinDev Canada | [Independent Accountability Mechanism](iams/findev_iam/README.md) |
+| FMO / DEG / Proparco | [Independent Complaints Mechanism](iams/fmo_deg_proparco_icm/README.md) |
+| Green Climate Fund | [Independent Redress Mechanism](iams/gcf_irm/README.md) |
+| IDB Group | [Independent Consultation and Investigation Mechanism](iams/idb_mici/README.md) |
+| IFC / MIGA | [Compliance Advisor Ombudsman](iams/ifc_miga_cao/README.md) |
+| International Climate Initiative | [Independent Complaint Mechanism](iams/iki_icm/README.md) |
+| JBIC | [Examiners for Environmental Guidelines](iams/jbic_examiners/README.md) |
+| JICA | [Examiners for the Guidelines for Environmental and Social Considerations](iams/jica_examiners/README.md) |
+| KfW Development Bank | [Central Complaints Office](iams/kfw_complaints/README.md) |
+| NEXI | [Environmental Guidelines Objection Procedures](iams/nexi_objections/README.md) |
+| Nordic Investment Bank | [Project Accountability](iams/nib_project_accountability/README.md) |
+| UNDP | [Social and Environmental Compliance Unit / Stakeholder Response Mechanism](iams/undp_secu_srm/README.md) |
+| World Bank / IBRD / IDA | [Inspection Panel / Dispute Resolution Service](iams/world_bank_ip_drs/README.md) |
 
-FMO, DEG and Proparco share one ICM guide while retaining their financing identities. KfW Development Bank has a separate complaints mechanism. The World Bank Panel, DRS and IFC/MIGA CAO retain their distinct roles and governing policy editions during the announced WBG integration transition.
+The [IAM directory](iams/README.md) also summarizes the coverage of each compilation. Shared mechanisms and different financing populations remain explicit: FMO/DEG/Proparco share an ICM; KfW Development Bank has a separate mechanism; the World Bank Panel, DRS and CAO retain their own roles and policy histories during the announced integration transition.
 
-## Comparisons and project studies
+## Using the archive
 
-The [comparison guide](comparison/README.md) connects access, governance, sequencing, time, disclosure and follow-up. These dimensions describe institutional arrangements and evidence; they are not an effectiveness league table.
+**Read an overview** for institutional context, policy changes, procedures and case lessons. **Open its data folder** for case lists, native attributes, milestone dates, report measures and source notes where available. CSVs can be previewed on GitHub or downloaded for analysis.
 
-[Mundra](case-studies/cgpl/README.md), [Bridge](case-studies/bridge/README.md), [Tanahu](case-studies/tanahu/README.md) and [Yanacocha](case-studies/yanacocha/README.md) connect complaints, findings, responses and evidence of implementation. Each identifies its source limits. Registration, a finding, an agreement, action completion and remedy are different observations.
+The supporting data use the **December 2026 augmented compilations**, with a common compilation reference date of **12 December 2026**. Individual source observations retain their own dates; 2026 is a partial reporting year. Official publications, Accountability Console observations and historical researcher records are separate layers, rather than a pooled unique-complaint total.
 
-## Dates, sources and research history
+## Supporting research
 
-Editorial revision: **15 December 2026**. A revision date is not a new observation date for historical case facts. Applicable policy, source publication, reporting period, event date and access check remain separate.
+[Supporting research](supporting-research/README.md) contains the project studies, cross-mechanism comparisons, methods, source catalogue and earlier notes. These explain and substantiate the institutional accounts. Full PDF collections and web-application files are outside this archive.
 
-The [source register](sources/records.json) records inspected pages and access limits. Selected policy claims have been checked against official sources; unchecked files, translations and unresolved evidence remain labelled. This research companion links to institutional guidance for current complaint submission information.
-
-[Earlier research](history/README.md), historical registers and [interface prototypes](wbg_ifc-miga_cao/site/README.md) remain available. The [legacy HTML directory](site/README.md) is retained as history. See the [refresh record](REFRESH.md) for the scope of this edition and its verification.
+This is a standalone collection of research content and supporting data. Additional interactive exploration is available at [IAM: Accountability in practice](https://iam.applied-anthro.com/).

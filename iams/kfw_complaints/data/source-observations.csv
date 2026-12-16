@@ -1,0 +1,2 @@
+source_id,source_url,source_sha256,edition,observed_at,retrieval_status,material_type,source_type,note
+official:kfw:0dc69c27382019332b2c,https://www.entwicklungsbank.kfw.de/Service/Complaints/Complaints-Register/,da98c7a6ec1d3dec73259f722a96ae71a476495b82b1c6cfc7c513b1418df0e2,,2026-11-23T11:34:30.948984+00:00,captured,official_response,official source version; not an entity identity,A source version or representation; hash does not establish a unique complaint identity.

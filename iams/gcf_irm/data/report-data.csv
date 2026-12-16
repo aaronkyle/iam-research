@@ -1,0 +1,7 @@
+dataset,measure_path,label,value,unit,period,source_url,source_locator,note
+gcf-status.json,/recordCount,recordCount,26,Source field; see measure_path and label,,,,
+gcf-status.json,/groups/0/count,count,13,Source field; see measure_path and label,,,,
+gcf-status.json,/groups/1/count,count,10,Source field; see measure_path and label,,,,
+gcf-status.json,/groups/2/count,count,1,Source field; see measure_path and label,,,,
+gcf-status.json,/groups/3/count,count,1,Source field; see measure_path and label,,,,
+gcf-status.json,/groups/4/count,count,1,Source field; see measure_path and label,,,,

@@ -1,0 +1,7 @@
+dataset,measure_path,label,value,unit,period,source_url,source_locator,note
+afd-casework.json,/annualReport/messagesLowerBoundExclusive,messagesLowerBoundExclusive,100,Source field; see measure_path and label,2025,https://www.afd.fr/sites/default/files/2026-08/rapport_dispositif_reclamations_afd_va-v2.pdf#page=7,,
+afd-casework.json,/annualReport/reviewedMessages,reviewedMessages,63,Source field; see measure_path and label,2025,https://www.afd.fr/sites/default/files/2026-08/rapport_dispositif_reclamations_afd_va-v2.pdf#page=7,,
+afd-casework.json,/annualReport/esComplaintsReceived,esComplaintsReceived,34,Source field; see measure_path and label,2025,https://www.afd.fr/sites/default/files/2026-08/rapport_dispositif_reclamations_afd_va-v2.pdf#page=7,,
+afd-casework.json,/annualReport/registeredComplaints,registeredComplaints,1,Source field; see measure_path and label,2025,https://www.afd.fr/sites/default/files/2026-08/rapport_dispositif_reclamations_afd_va-v2.pdf#page=7,,
+afd-casework.json,/annualReport/registrationSharePercentCalculated,registrationSharePercentCalculated,2.94,Source field; see measure_path and label,2025,https://www.afd.fr/sites/default/files/2026-08/rapport_dispositif_reclamations_afd_va-v2.pdf#page=7,,
+afd-casework.json,/annualReport/registrationRatePercentReported,registrationRatePercentReported,3,Source field; see measure_path and label,2025,https://www.afd.fr/sites/default/files/2026-08/rapport_dispositif_reclamations_afd_va-v2.pdf#page=7,,

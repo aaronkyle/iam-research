@@ -1,0 +1,2 @@
+source_id,source_url,source_sha256,edition,observed_at,retrieval_status,material_type,source_type,note
+official:nexi:d4ae223b10782d8d45d9,https://www.nexi.go.jp/en/environment/objection.html,e221909316d1d24a314a192599c4c605e1b1d75c6df2f52b083add610970f27b,,2026-11-23T11:34:32.030879+00:00,captured,official_response,official source version; not an entity identity,A source version or representation; hash does not establish a unique complaint identity.
