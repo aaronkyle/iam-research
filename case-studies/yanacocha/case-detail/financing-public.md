@@ -1,35 +1,21 @@
+# Yanacocha: historical financing evidence
 
-13607 August 1994
+> **Continuing research:** Read the [expanded web edition](https://iam.applied-anthro.com/ifc-miga-cao/overview) for this topic.
 
-http://documents.worldbank.org/curated/en/326631468326429603/pdf/multi0page.pdf
+Editorial revision: 15 December 2026. Historical evidence retains its own dates.
 
-International Finance Corporation
+The original note contains OCR fragments from an IFC *Report on Operations* dated **5 August 1994**, with a reference to document **13607** and a locator recorded as **156 / 176**. The pages and table columns have not been independently checked against the original in this revision.
 
-R1EPORT ON OPERATIONS
+Original report endpoint (unchecked): `http://documents.worldbank.org/curated/en/326631468326429603/pdf/multi0page.pdf`.
 
-August 5,1994
-TO THE BOARD OF GOVERNORS,
+| Historical evidence | Date / locator as recorded | Interpretation status |
+| --- | --- | --- |
+| Maqui Maqui / Minera Yanacocha expansion narrative | Report dated 5 August 1994 | Report/OCR lead; not a verified current project description |
+| Loan, syndication and swap entries | Same extract | Instrument, currency, commitment and disbursement require source checking |
+| IFC investment table | Recorded page 156 / 176 | OCR columns are not reliable enough to publish checked amounts |
 
+A financing reconstruction should keep investment approvals, instruments, commitments, disbursements, ownership and exit distinct. Historical exposure does not establish current ownership. Preserve project identifiers only when confirmed in the source; the document number above is not automatically a project ID.
 
-MineraYanacochaS.A.* will increasegold production by 184,000 ounces per year by developing the Maqui Maqui ore body and integrating its operations  with the Carachugo mine. Project cost $53.8 million. FINANCINC;
-"'uIflti"'Ib I'f I IS. IlIaifihn  
+The [Yanacocha research guide](../README.md) separates financing evidence from CAO findings and secondary interpretation.
 
-Loan 10.0
-
-Syndications 5.0
-
-Swap 0.9 § 15.9
-
-
-
-[156 / 176]
-Origirtal Iuistinrens helfiwr the Corptrmaian
-.rantnmitBmneut (ipsdli ding unJiJhurani bahnnirs
-Fiscyl punr rai&,in of U. ilalAirs) ruaail&ms ufU. duA dlar)
-in wldrl,h
-coinsulmeults 'Tel Ttuld Epoily Tetal lans
-C.uNarj} mrqioan erwer eram. gauIanelebigr Setor were made IFC syndicatins Leans tft L:) uSES equfily
-
-Yanacocha S.i. Mining FY93 12.7 14.0 123 03 12.7
-19.8 12.0 31.8
-
+The [earlier research extract](../../../history/0bd49c1/case-studies/yanacocha/case-detail/financing-public.md) is preserved with its original strings and source addresses. It has not been revalidated by preservation.

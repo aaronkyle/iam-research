@@ -1,132 +1,58 @@
+# IAM · Accountability in practice
 
-## international accountability mechanisms
+Independent accountability mechanisms provide ways for people affected by development-finance projects to raise concerns, seek agreed solutions and examine whether institutions followed their policies.
 
-This work focuses on mechanisms within the [Independent Accountability Mechanisms Network (IAMnet)](https://accountability.worldbank.org/en/iamnet)&mdash;a professional membership network.<sup>[criteria for participation and principles for cooperation](https://thedocs.worldbank.org/en/doc/3043c724b44d475060e19be691c1a0ae-0490092016/original/IAMnet-Criteria-for-Participation-and-Principles-for-Cooperation-september-2016-ENGLISH.pdf)</sup>
+This repository is the **Markdown research companion** to [IAM: Accountability in practice](https://iam.applied-anthro.com/). Read concise guides, selected comparisons and evidence notes here; use the web edition for interactive casework and deeper exploration.
 
-Work on this repository is in its very early stages. I am currently still culling data from across IAM member pages:
+## Start with a question
 
-* [`adb`](./adb_am/) <!-- included in Susan Park's database -->
-* [`afdb`](./afdb_irm/) <!-- included in Susan Park's database -->
-* [`ebrd`](./ebrd_pcm/) <!-- included in Susan Park's database -->
-* [`eib`](./eib_cm/) <!-- NOT included in Susan Park's database -->
-* [`idb_idb`](./idb-iic_mici/) <!-- included in Susan Park's database -->
-* [`idb_iic`](./idb-iic_mici/) <!-- included in Susan Park's database -->
-* [`world-bank.md`](./wbg_idb-ida_ip/) <!-- included in Susan Park's database -->
+- **Which mechanism covers the project?** Find the institution in the guide directory below.
+- **Who can file, and what happens next?** Read [access and pathways](comparison/IAM-comparison_fairness.md) and the [process comparison](comparison/process-handling.md).
+- **Who controls the process?** Compare [independence](comparison/independence.md) and [institutional structure](comparison/structure.md).
+- **What changed for affected people?** Follow [project studies](case-studies/README.md), [monitoring](comparison/IAM-comparison_monitoring.md) and [lessons](comparison/themes-and-lessons.md).
+- **How strong is the evidence?** Read the [methods](methods/README.md), [coverage and gaps](methods/coverage.md) and [source guide](sources/README.md).
 
-**NOTE:** Just a bit after I began this project, [Susan Park](https://susanmpark.com/) [published a database of claims submitted to MDB accountability mechanisms between 1994 and 2016](https://susanmpark.com/database-multilateral-development-banks-accountability-mechanisms).  I'll eventually cross-reference this resource).
+## Institutional guides
 
-I would ulitmately like to build a tool that pulls and re-organizes these data into a common framework.
+Each of the web edition’s 22 institutional guides has a substantive Markdown overview. Seven retain the repository’s existing research-folder paths; fifteen extend its coverage. A guide is an editorial unit: it is not a count of IAMnet members or a claim of complete global coverage.
 
+| Institution and mechanism | Web edition |
+| --- | --- |
+| [ADB · Accountability Mechanism](adb_am/README.md) | [Expanded guide](https://iam.applied-anthro.com/adb-am/overview) |
+| [AFD · Environmental and social complaints](afd_es_complaints/README.md) | [Expanded guide](https://iam.applied-anthro.com/afd-es-complaints/overview) |
+| [AfDB · Independent Recourse Mechanism](afdb_irm/README.md) | [Expanded guide](https://iam.applied-anthro.com/afdb-irm/overview) |
+| [AIIB · Project-affected People’s Mechanism](aiib_ppm/README.md) | [Expanded guide](https://iam.applied-anthro.com/aiib-ppm/overview) |
+| [BSTDB · Complaints Mechanism](bstdb_complaints/README.md) | [Expanded guide](https://iam.applied-anthro.com/bstdb-complaints/overview) |
+| [CDB · Projects Complaints Mechanism](cdb_pcm/README.md) | [Expanded guide](https://iam.applied-anthro.com/cdb-pcm/overview) |
+| [DFC · Independent Accountability Mechanism](us_dfc_iam/README.md) | [Expanded guide](https://iam.applied-anthro.com/us-dfc-iam/overview) |
+| [EBRD · IPAM](ebrd_pcm/README.md) | [Expanded guide](https://iam.applied-anthro.com/ebrd-ipam/overview) |
+| [EIB Group · Complaints Mechanism](eib_cm/README.md) | [Expanded guide](https://iam.applied-anthro.com/eib-cm/overview) |
+| [FinDev Canada · IAM](findev_iam/README.md) | [Expanded guide](https://iam.applied-anthro.com/findev-iam/overview) |
+| [FMO / DEG / Proparco · ICM](fmo_deg_proparco_icm/README.md) | [Expanded guide](https://iam.applied-anthro.com/fmo-deg-proparco-icm/overview) |
+| [GCF · Independent Redress Mechanism](gcf_irm/README.md) | [Expanded guide](https://iam.applied-anthro.com/gcf-irm/overview) |
+| [IDB Group · MICI](idb-iic_mici/README.md) | [Expanded guide](https://iam.applied-anthro.com/idb-mici/overview) |
+| [IFC / MIGA · CAO](wbg_ifc-miga_cao/README.md) | [Expanded guide](https://iam.applied-anthro.com/ifc-miga-cao/overview) |
+| [IKI · Independent Complaint Mechanism](iki_icm/README.md) | [Expanded guide](https://iam.applied-anthro.com/iki-icm/overview) |
+| [JBIC · Examiners](jbic_examiners/README.md) | [Expanded guide](https://iam.applied-anthro.com/jbic-examiners/overview) |
+| [JICA · Examiners](jica_examiners/README.md) | [Expanded guide](https://iam.applied-anthro.com/jica-examiners/overview) |
+| [KfW Development Bank · Complaints](kfw_complaints/README.md) | [Expanded guide](https://iam.applied-anthro.com/kfw-complaints/overview) |
+| [NEXI · Objection Procedures](nexi_objections/README.md) | [Expanded guide](https://iam.applied-anthro.com/nexi-objections/overview) |
+| [NIB · Project Accountability](nib_project_accountability/README.md) | [Expanded guide](https://iam.applied-anthro.com/nib-project-accountability/overview) |
+| [UNDP · SECU / SRM](undp_secu_srm/README.md) | [Expanded guide](https://iam.applied-anthro.com/undp-secu-srm/overview) |
+| [World Bank · Inspection Panel / DRS](wbg_ibrd-ida_ip/README.md) | [Expanded guide](https://iam.applied-anthro.com/world-bank-ip-drs/overview) |
 
---
+FMO, DEG and Proparco share one ICM guide while retaining their financing identities. KfW Development Bank has a separate complaints mechanism. The World Bank Panel, DRS and IFC/MIGA CAO retain their distinct roles and governing policy editions during the announced WBG integration transition.
 
-IAMnet mechanisms included in this repository's original research outline:
+## Comparisons and project studies
 
-* African Development Bank (AfDB) - [Independent Recourse Mechanism](https://irm.afdb.org/) (IRM)
-    - [Operating Rules and Procedures (2021)](https://irm.afdb.org/sites/default/files/documents/IRM%20New%20Operating%20Rrules%20%26%20Procedures%20-%20July-2021.pdf)
+The [comparison guide](comparison/README.md) connects access, governance, sequencing, time, disclosure and follow-up. These dimensions describe institutional arrangements and evidence; they are not an effectiveness league table.
 
-* Asian Development Bank (ADB) - [Accountability Mechanism](https://www.adb.org/who-we-are/accountability-mechanism)
-    - Problem-solving function: [Office of the Special Project Facilitator](https://www.adb.org/who-we-are/accountability-mechanism/problem-solving-function) (OSPF)
-    - Compliance review function: [Compliance Review Panel](https://www.adb.org/who-we-are/accountability-mechanism/compliance-review-function) (CRP)
-    - [Accountability Mechanism Policy (2012)](https://www.adb.org/documents/accountability-mechanism-policy-2012)
+[Mundra](case-studies/cgpl/README.md), [Bridge](case-studies/bridge/README.md), [Tanahu](case-studies/tanahu/README.md) and [Yanacocha](case-studies/yanacocha/README.md) connect complaints, findings, responses and evidence of implementation. Each identifies its source limits. Registration, a finding, an agreement, action completion and remedy are different observations.
 
-* Black Sea Trade and Development Bank (BSTDB) - [Independent Accountability Complaints Mechanism](https://www.bstdb.org/knowledge-center#complaints-form)
-    - [Procedure for the Receipt, Retention and Treatment of Complaints](https://www.bstdb.org/sites/default/files/2025-09/Proc_Receipt_Retention_Complaints.pdf)
+## Dates, sources and research history
 
-* Caribbean Development Bank (CDB) - [Projects Complaints Mechanism, Office of Integrity, Compliance and Accountability](https://www.caribank.org/about-us/corporate-governance/office-integrity-compliance-and-accountability) (ICA-PCM)
-    - [Projects Complaints Mechanism Policy (2015)](https://www.caribank.org/about-us/policies-and-strategies/projects-complaints-mechanism-policy)
+Editorial revision: **15 December 2026**. A revision date is not a new observation date for historical case facts. Applicable policy, source publication, reporting period, event date and access check remain separate.
 
-* Deutsche Investitions- und Entwicklungsgesellschaft (DEG) - [Independent Complaints Mechanism](https://www.deginvest.de/%C3%9Cber-uns/Verantwortung/Beschwerdemanagement/index-2.html) (ICM)
-    - [Independent Complaints Mechanism Policy (2026)](https://www.deginvest.de/DEG-Documents-in-English/About-us/Responsibility/Complaint-Mechanism-Policy-2026.pdf)
+The [source register](sources/records.json) records inspected pages and access limits. Selected policy claims have been checked against official sources; unchecked files, translations and unresolved evidence remain labelled. This research companion links to institutional guidance for current complaint submission information.
 
-* European Bank for Reconstruction and Development (EBRD) - [Independent Project Accountability Mechanism](https://www.ebrd.com/home/what-we-do/projects/independent-project-accountability-mechanism.html) (IPAM)
-    - Grievance redress: [Problem Solving](https://www.ebrd.com/home/what-we-do/projects/independent-project-accountability-mechanism/problem-solving.html)
-    - Compliance review: [Compliance](https://www.ebrd.com/home/what-we-do/projects/independent-project-accountability-mechanism/compliance.html)
-    - [Project Accountability Policy (2019)](https://www.ebrd.com/home/what-we-do/projects/independent-project-accountability-mechanism/our-policies.html)
-
-* European Investment Bank (EIB) - [EIB Group Complaints Mechanism](https://www.eib.org/en/about/accountability/complaints/) (EIB-CM)
-    - [Complaints Mechanism Policy (2018)](https://www.eib.org/en/publications/complaints-mechanism-policy)
-    - [Complaints Mechanism Procedures (2018)](https://www.eib.org/en/publications/complaints-mechanism-procedures)
-
-* Inter-American Development Bank Group (IDB Group) - [Independent Consultation and Investigation Mechanism](https://mici.iadb.org/en) ([MICI](# "Mecanismo Independiente de Consulta e Investigación"))
-    - Grievance redress: [Consultation Phase](https://mici.iadb.org/en/consultation-phase)
-    - Compliance review: [Compliance Review Phase](https://mici.iadb.org/en/compliance-review-phase)
-    - [MICI-IDB Policy (MI-47-8; 2014)](https://mici.iadb.org/en/publications/MICIpolicy) [[IDB](https://www.iadb.org/en), [IDB Lab](https://bidlab.org/en)]
-    - [MICI-IIC / IDB Invest Policy (CII/MI-1-4; 2015)](https://mici.iadb.org/en/publications/MICIpolicyIDBinvest) [[IDB Invest](https://www.idbinvest.org/en)]
-
-* International Finance Corporation and Multilateral Investment Guarantee Agency (IFC/MIGA) - [Compliance Advisor Ombudsman](https://www.cao-ombudsman.org/) (CAO)
-    - Grievance redress: [Dispute Resolution](https://www.cao-ombudsman.org/how-we-work/dispute-resolution)
-    - Compliance review: [Compliance](https://www.cao-ombudsman.org/how-we-work/compliance)
-    - Institutional learning: [Advisory](https://www.cao-ombudsman.org/how-we-work/advisory)
-    - [IFC/MIGA Independent Accountability Mechanism (CAO) Policy (2021)](https://www.cao-ombudsman.org/sites/default/files/CAO%20Policy%20Layout/CAO-Policy-ENG.pdf)
-
-* Japan Bank for International Cooperation (JBIC) - [Examiners for Environmental Guidelines](https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html)
-    - [Procedures to Submit Objections Concerning JBIC Guidelines](https://www.jbic.go.jp/en/business-areas/environment/disagree/image/procedure_04_en.pdf)
-    - [Major Rules for Establishment of Examiners for Environmental Guidelines](https://www.jbic.go.jp/en/business-areas/environment/disagree/image/procedure_03_en.pdf)
-
-* Netherlands Development Finance Company (FMO) - [Independent Complaints Mechanism](https://www.fmo.nl/independent-complaints-mechanism) (ICM)
-    - [Independent Complaints Mechanism Policy (2026)](https://fmo.procurios.cloud/l/en/library/download/urn:uuid:1c345863-472b-4c8c-8603-e738d6cbdb23/2026_03_01_final_icm_policy.pdf)
-
-* Nippon Export and Investment Insurance (NEXI) - [Objection Procedures on Environmental Guidelines](https://www.nexi.go.jp/en/environment/objection.html)
-    - [Procedures to Submit Objections on NEXI Guidelines (amended 2022)](https://www.nexi.go.jp/en/environment/pdf/08b_1.pdf)
-
-* Nordic Investment Bank (NIB) - [Project-related non-compliance reporting](https://www.nib.int/about/integrity-and-compliance/report-project-related-non-compliance)
-    - [Project Accountability Policy (2024)](https://www.nib.int/files/0ec0ce180967e5ddcb597a23c50060022b7ff0e4/project-accountability-policy.pdf)
-
-* U.S. International Development Finance Corporation (DFC; successor to OPIC) - [Independent Accountability Mechanism](https://www.dfc.gov/our-impact/transparency/independent-accountability-mechanism)
-    - [Terms of Reference (2024)](https://www.dfc.gov/sites/default/files/media/documents/IAM%20ToR%20Final%20Clean%20Dec%204%202024.pdf)
-
-* United Nations Development Programme (UNDP) - [Social and Environmental Compliance Review and Stakeholder Response Mechanism](https://www.undp.org/accountability/audit/social-and-environmental-compliance-review-and-stakeholder-response-mechanism)
-    - Grievance redress: [Stakeholder Response Mechanism](https://www.undp.org/accountability/audit/secu-srm/stakeholder-response-mechanism) (SRM)
-    - Compliance review: [Social and Environmental Compliance Unit](https://www.undp.org/secu) (SECU)
-    - [SECU policy documents and investigation guidelines](https://www.undp.org/secu/policy-documents)
-    - [Stakeholder Response Mechanism guidance note](https://www.undp.org/publications/stakeholder-response-mechanism-0)
-
-* World Bank - [World Bank Accountability Mechanism](https://accountability.worldbank.org/en/home)
-    - Compliance review: [Inspection Panel](https://www.inspectionpanel.org/)
-    - Grievance redress: [Dispute Resolution Service](https://accountability.worldbank.org/en/dispute-resolution) (DRS)
-    - [Inspection Panel Operating Procedures (2025)](https://thedocs.worldbank.org/en/doc/490daf48ca0ec1e3f7bf45c8dcc67ef3-0490092025/original/2025-IPN-Operating-Procedures.pdf)
-    - [Dispute Resolution Service Operating Procedures (2025)](https://thedocs.worldbank.org/en/doc/e7197f5153bc487269d50f3411f11018-0490092025/original/2025-AM-DRS-Operating-Procedures.pdf)
-
-<!--
-Historical IAM link snapshot for forensic research and Wayback Machine lookup.
-README.md and its IAM link list were first created in this repository on
-2017-06-05. These were the links in the last pre-refresh version:
-
-IAMnet: http://independentaccountabilitymechanism.net/
-Principles: http://independentaccountabilitymechanism.net/ocrp002p.nsf/0/CABCCCEB3370236948257F4700200EEE/%24file/Principles%20for%20Cooperation%20among%20IAMs%20-%20Final.pdf
-Criteria: http://independentaccountabilitymechanism.net/ocrp002p.nsf/0/A706B9DAD41DF79E48257F4700293F6F/%24file/Criteria%20for%20participation%20in%20IAM%20network%20Final.pdf
-Table view: http://applied-anthro.com/context/accountability-mechanisms/site/index.html
-AfDB IRM: https://www.afdb.org/en/about-us/organisational-structure/independent-review-mechanism-irm/
-AfDB operating rules: https://www.afdb.org/fileadmin/uploads/afdb/Documents/Compliance-Review/Revised_IRM_Operating_Rules_and_Procedures_2015.pdf
-ADB Accountability Mechanism: https://www.adb.org/site/accountability-mechanism/main
-ADB Compliance Review Panel: http://compliance.adb.org/dir0035p.nsf/alldocs/BDAO-7XG526?OpenDocument
-BSTDB complaints: http://www.bstdb.org/contacts/complaints
-CDB complaints: http://www.caribank.org/about-cdb/contact-us
-DEG Independent Complaints Mechanism: https://www.deginvest.de/International-financing/DEG/Die-DEG/Verantwortung/Beschwerdemanagement/
-EBRD Project Complaint Mechanism: http://www.ebrd.com/work-with-us/project-finance/project-complaint-mechanism.html
-EBRD PCM rules: http://www.ebrd.com/downloads/integrity/pcmrules.pdf
-EIB Complaints Mechanism: http://www.eib.org/about/accountability/complaints/
-EIB Complaints Mechanism Policy: http://www.eib.org/infocentre/publications/all/complaints-mechanism-policy
-EIB operating procedures: http://www.eib.org/attachments/strategies/complaints_mechanism_operating_procedures_en.pdf
-IDB MICI: http://www.iadb.org/en/mici/mici,1752.html
-MICI-IDB Policy: http://www.iadb.org/document.cfm?id=40792853
-IDB: http://www.iadb.org/en/inter-american-development-bank,2837.html
-MIF: http://www.fomin.org/en-us/
-MICI-IIC Policy: http://www.iadb.org/document.cfm?id=40151002
-IIC: http://www.iic.org/en
-IFC/MIGA CAO: http://www.cao-ombudsman.org/
-JBIC OEEG: https://www.jbic.go.jp/en/efforts/environment/disagree/procedure
-FMO Independent Complaints Mechanism: https://www.fmo.nl/project-related-complaints
-NEXI objection procedures: http://nexi.go.jp/en/environment/objection.html
-NIB complaints: http://www.nib.int/contact_us/report_misconduct_corruption_and_non-compliance
-OPIC Office of Accountability: http://www.opic.gov/who-we-are/office-of-accountability
-UNDP SECU/SRM: http://www.undp.org/content/undp/en/home/operations/accountability/secu-srm/
-World Bank Inspection Panel: http://ewebapps.worldbank.org/apps/ip/Pages/Home.aspx
-World Bank Inspection Panel operating procedures: http://ewebapps.worldbank.org/apps/ip/PanelMandateDocuments/2014%20Updated%20Operating%20Procedures.pdf
--->
-
-
-## references:
-
-* Independent Accountability Mechanisms Network (IAMnet): https://accountability.worldbank.org/en/iamnet
+[Earlier research](history/README.md), historical registers and [interface prototypes](wbg_ifc-miga_cao/site/README.md) remain available. The [legacy HTML directory](site/README.md) is retained as history. See the [refresh record](REFRESH.md) for the scope of this edition and its verification.

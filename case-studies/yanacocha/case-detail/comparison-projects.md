@@ -1,7 +1,19 @@
+# Choosing comparison projects
 
+> **Continuing research:** Read the [expanded web edition](https://iam.applied-anthro.com/project-studies) for this topic.
 
-2007 - [NORTHERN PERU COPPER  6030-02 TECHNICAL REPORT: EL GALENO PROJECT PREFEASIBILITY STUDY](https://www.sec.gov/Archives/edgar/data/1348648/000110465907020514/a07-8431_1ex99d6.htm)
+Editorial revision: 15 December 2026. Historical evidence retains its own dates.
 
+A comparison needs a question and an explicit inclusion rule. A shared commodity, country or financier alone does not make impacts, complainants or outcomes equivalent.
 
+| Question | Inclusion rule | Evidence needed |
+| --- | --- | --- |
+| How are water and livelihood concerns recognized? | Documented complaint with comparable recognition or baseline issues | Proceeding identifier, source, affected groups and governing standards |
+| What follows an agreement or finding? | Traceable response and later observation | Action, responsible actor, resources, monitoring and community accounts |
+| What changes after financial exit? | Documented investment end and subsequent accountability work | Exit instrument/date and evidence of changing remedial responsibilities |
 
-2010 - [PERÚ Cooperación Técnica No Reembolsable No. ATN/JC-10641-PE. "Plan de Gestión en las Cuencas de los Ríos Mashcón y Chonta, con Énfasis en el Afianzamiento Hídrico en las Subcuencas Azufre, Paccha y Río Grande, de Chonta, Cajamarca, Perú".](http://www.ana.gob.pe/sites/default/files/normatividad/files/plan_gestion_recursos_hidricos_mashcon_chonta_0_0.pdf)
+The [Mundra](../../cgpl/README.md), [Bridge](../../bridge/README.md) and [Tanahu](../../tanahu/README.md) studies provide evidence chains to inspect, not automatically matched comparators. The [Yanacocha guide](../README.md) identifies gaps before any systematic comparison.
+
+The short original candidate list remains in history. No candidate is promoted here to an equivalent case without a documented proceeding and matching research question.
+
+The [earlier research extract](../../../history/0bd49c1/case-studies/yanacocha/case-detail/comparison-projects.md) is preserved with its original strings and source addresses. It has not been revalidated by preservation.

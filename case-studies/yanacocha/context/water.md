@@ -1,6 +1,15 @@
+# Water, place and knowledge: a reading lead
 
-<!--
-[The Hydrology of a Sacred Mountain:BOOK CHAPTER](https://read.dukeupress.edu/books/book/191/chapter-abstract/107797/The-Hydrology-of-a-Sacred-Mountain?redirectedFrom=fulltext) - https://doi.org/10.1215/9780822375869-004
+> **Continuing research:** Read the [expanded web edition](https://iam.applied-anthro.com/themes-and-lessons) for this topic.
 
-This chapter focuses on the protests against the expansion of the Yanacocha gold mine into Cerro Quilish (Mount Quilish). In campaigns against the mining project, Cerro Quilish was an aquifer (a store of life-sustaining water) and an Apu (usually translated from Quechua as “sacred mountain”). Crucially, the knowledges that shaped the Quilish campaigns were not part of an already existing “indigenous tradition,” nor were they simply a set of meanings that environmentalists, scientists, and protestors assigned to a preexisting thing. Rather, their discursive practices and the mountain’s material form (as a mineral deposit, aquifer, and Apu) were mutually articulated as the controversy took shape. The chapter examines the practices that bring entities into being and suggests that contemporary conflicts involve an ongoing process of contestation over socionatural worlds.
--->
+Editorial revision: 15 December 2026. Historical evidence retains its own dates.
+
+The earlier note identifies the chapter **“The Hydrology of a Sacred Mountain”**, DOI `10.1215/9780822375869-004`, in Duke University Press’s catalogue. Its [publisher record](https://doi.org/10.1215/9780822375869-004) is a bibliographic lead; the full chapter has not been consulted in this revision.
+
+The inherited note connects the source with the Cerro Quilish controversy and the meanings of a mountain as water source, mineral deposit and sacred place. That is a description of the research lead, not an independently checked interpretation of the full chapter.
+
+For the case study, ask how hydrological knowledge, cultural relations and competing accounts of place shape baseline definition and stakeholder recognition. Identify whose categories appear in project assessment and whose claims are left outside it. Those questions require attributed evidence before becoming findings.
+
+The copied chapter abstract is retained only in the historical note below. A future full annotation should verify authorship, book, chapter pages, publication date and the argument in context.
+
+The [earlier research extract](../../../history/0bd49c1/case-studies/yanacocha/context/water.md) is preserved with its original strings and source addresses. It has not been revalidated by preservation.
