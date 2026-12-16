@@ -1,0 +1,2 @@
+source_id,source_url,source_sha256,edition,observed_at,retrieval_status,material_type,source_type,note
+official:findev:90e4bdff8bac825fe48c,https://www.findevcanada.ca/en/case-register,ac4ccc52609f38458eb29a0a21168b88d1f9e590b607bc0641c4ac48077d7339,,2026-11-23T11:34:20.774471+00:00,captured,official_response,official source version; not an entity identity,A source version or representation; hash does not establish a unique complaint identity.

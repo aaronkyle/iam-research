@@ -1,0 +1,2 @@
+source_id,source_url,source_sha256,edition,observed_at,retrieval_status,material_type,source_type,note
+official:jica:366530dfdfe7ba5fdfcf,https://www.jica.go.jp/english/about/policy/environment/objection/index.html,2235b0132cfef8eb7cbe7a872e684154f5bb5d49cb90565888c8e28cf4da9abd,,2026-11-23T11:34:29.982734+00:00,captured,official_response,official source version; not an entity identity,A source version or representation; hash does not establish a unique complaint identity.

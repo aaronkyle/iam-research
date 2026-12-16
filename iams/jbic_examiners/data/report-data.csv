@@ -1,0 +1,9 @@
+dataset,measure_path,label,value,unit,period,source_url,source_locator,note
+jbic-casework.json,/summary/registerEntries,registerEntries,9,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/datedAcceptances,datedAcceptances,8,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/exactDateAssertions,exactDateAssertions,36,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/recordsWithoutExactDates,recordsWithoutExactDates,1,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/retainedSourceDocuments,retainedSourceDocuments,11,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/registerLinkedDocuments,registerLinkedDocuments,8,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/recentComparableHistories,recentComparableHistories,2,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,
+jbic-casework.json,/summary/closedLabels,closedLabels,7,Source field; see measure_path and label,2026-11-22,https://www.jbic.go.jp/en/business-areas/environment/disagree/procedure.html,,

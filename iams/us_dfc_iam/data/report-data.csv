@@ -1,0 +1,5 @@
+dataset,measure_path,label,value,unit,period,source_url,source_locator,note
+dfc-fy2025.json,/eligibleRequests,eligibleRequests,5,Source field; see measure_path and label,1 October 2024 to 30 September 2025,https://www.dfc.gov/sites/default/files/media/documents/DFC%20IAM%20FY25%20Annual%20Activities%20Report.pdf#page=6,,
+dfc-fy2025.json,/projectsWithRequests,projectsWithRequests,3,Source field; see measure_path and label,1 October 2024 to 30 September 2025,https://www.dfc.gov/sites/default/files/media/documents/DFC%20IAM%20FY25%20Annual%20Activities%20Report.pdf#page=6,,
+dfc-fy2025.json,/ongoingProjects,ongoingProjects,1,Source field; see measure_path and label,1 October 2024 to 30 September 2025,https://www.dfc.gov/sites/default/files/media/documents/DFC%20IAM%20FY25%20Annual%20Activities%20Report.pdf#page=6,,
+dfc-fy2025.json,/projectsUnderReview,projectsUnderReview,4,Source field; see measure_path and label,1 October 2024 to 30 September 2025,https://www.dfc.gov/sites/default/files/media/documents/DFC%20IAM%20FY25%20Annual%20Activities%20Report.pdf#page=6,,
