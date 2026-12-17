@@ -8,30 +8,30 @@ Start with an IAM below. Each overview explains its institutional history, manda
 
 | Institution | Mechanism overview and data |
 | --- | --- |
-| ADB | [Accountability Mechanism](iams/adb_am/README.md) |
-| AFD | [Environmental and Social Complaints Mechanism](iams/afd_es_complaints/README.md) |
-| AfDB | [Independent Recourse Mechanism](iams/afdb_irm/README.md) |
-| AIIB | [Project-affected People’s Mechanism](iams/aiib_ppm/README.md) |
-| BSTDB | [Complaints Mechanism](iams/bstdb_complaints/README.md) |
-| CDB | [Projects Complaints Mechanism](iams/cdb_pcm/README.md) |
-| DFC / OPIC | [Independent Accountability Mechanism](iams/us_dfc_iam/README.md) |
-| EBRD | [Independent Project Accountability Mechanism](iams/ebrd_ipam/README.md) |
-| EIB Group | [Complaints Mechanism](iams/eib_cm/README.md) |
-| FinDev Canada | [Independent Accountability Mechanism](iams/findev_iam/README.md) |
-| FMO / DEG / Proparco | [Independent Complaints Mechanism](iams/fmo_deg_proparco_icm/README.md) |
-| Green Climate Fund | [Independent Redress Mechanism](iams/gcf_irm/README.md) |
-| IDB Group | [Independent Consultation and Investigation Mechanism](iams/idb_mici/README.md) |
-| IFC / MIGA | [Compliance Advisor Ombudsman](iams/ifc_miga_cao/README.md) |
-| International Climate Initiative | [Independent Complaint Mechanism](iams/iki_icm/README.md) |
-| JBIC | [Examiners for Environmental Guidelines](iams/jbic_examiners/README.md) |
-| JICA | [Examiners for the Guidelines for Environmental and Social Considerations](iams/jica_examiners/README.md) |
-| KfW Development Bank | [Central Complaints Office](iams/kfw_complaints/README.md) |
-| NEXI | [Environmental Guidelines Objection Procedures](iams/nexi_objections/README.md) |
-| Nordic Investment Bank | [Project Accountability](iams/nib_project_accountability/README.md) |
-| UNDP | [Social and Environmental Compliance Unit / Stakeholder Response Mechanism](iams/undp_secu_srm/README.md) |
-| World Bank / IBRD / IDA | [Inspection Panel / Dispute Resolution Service](iams/world_bank_ip_drs/README.md) |
+| ADB | [Accountability Mechanism](adb_am/README.md) |
+| AFD | [Environmental and Social Complaints Mechanism](afd_es_complaints/README.md) |
+| AfDB | [Independent Recourse Mechanism](afdb_irm/README.md) |
+| AIIB | [Project-affected People’s Mechanism](aiib_ppm/README.md) |
+| BSTDB | [Complaints Mechanism](bstdb_complaints/README.md) |
+| CDB | [Projects Complaints Mechanism](cdb_pcm/README.md) |
+| DFC / OPIC | [Independent Accountability Mechanism](us_dfc_iam/README.md) |
+| EBRD | [Independent Project Accountability Mechanism](ebrd_ipam/README.md) |
+| EIB Group | [Complaints Mechanism](eib_cm/README.md) |
+| FinDev Canada | [Independent Accountability Mechanism](findev_iam/README.md) |
+| FMO / DEG / Proparco | [Independent Complaints Mechanism](fmo_deg_proparco_icm/README.md) |
+| Green Climate Fund | [Independent Redress Mechanism](gcf_irm/README.md) |
+| IDB Group | [Independent Consultation and Investigation Mechanism](idb_mici/README.md) |
+| IFC / MIGA | [Compliance Advisor Ombudsman](ifc_miga_cao/README.md) |
+| International Climate Initiative | [Independent Complaint Mechanism](iki_icm/README.md) |
+| JBIC | [Examiners for Environmental Guidelines](jbic_examiners/README.md) |
+| JICA | [Examiners for the Guidelines for Environmental and Social Considerations](jica_examiners/README.md) |
+| KfW Development Bank | [Central Complaints Office](kfw_complaints/README.md) |
+| NEXI | [Environmental Guidelines Objection Procedures](nexi_objections/README.md) |
+| Nordic Investment Bank | [Project Accountability](nib_project_accountability/README.md) |
+| UNDP | [Social and Environmental Compliance Unit / Stakeholder Response Mechanism](undp_secu_srm/README.md) |
+| World Bank / IBRD / IDA | [Inspection Panel / Dispute Resolution Service](world_bank_ip_drs/README.md) |
 
-The [IAM directory](iams/README.md) also summarizes the coverage of each compilation. Shared mechanisms and different financing populations remain explicit: FMO/DEG/Proparco share an ICM; KfW Development Bank has a separate mechanism; the World Bank Panel, DRS and CAO retain their own roles and policy histories during the announced integration transition.
+The [IAM directory](notes.md) also summarizes the coverage of each compilation. Shared mechanisms and different financing populations remain explicit: FMO/DEG/Proparco share an ICM; KfW Development Bank has a separate mechanism; the World Bank Panel, DRS and CAO retain their own roles and policy histories during the announced integration transition.
 
 ## Using the archive
 
