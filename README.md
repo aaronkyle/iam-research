@@ -31,7 +31,7 @@ Start with an IAM below. Each overview explains its institutional history, manda
 | UNDP | [Social and Environmental Compliance Unit / Stakeholder Response Mechanism](undp_secu_srm/README.md) |
 | World Bank / IBRD / IDA | [Inspection Panel / Dispute Resolution Service](world_bank_ip_drs/README.md) |
 
-The [IAM directory](README.md) also summarizes the coverage of each compilation. Shared mechanisms and different financing populations remain explicit: FMO/DEG/Proparco share an ICM; KfW Development Bank has a separate mechanism; the World Bank Panel, DRS and CAO retain their own roles and policy histories during the announced integration transition.
+The [IAM directory](notes.md) also summarizes the coverage of each compilation. Shared mechanisms and different financing populations remain explicit: FMO/DEG/Proparco share an ICM; KfW Development Bank has a separate mechanism; the World Bank Panel, DRS and CAO retain their own roles and policy histories during the announced integration transition.
 
 ## Using the archive
 
